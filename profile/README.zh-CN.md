@@ -2,37 +2,45 @@
 
 [English](README.md) | 简体中文
 
-面向工作站与工控场景的模块化 Linux KVM/VFIO 虚拟化平台与全链路 OEM 固件/硬件一致化工具集。
+面向工作站与工控场景的模块化 Linux KVM/VFIO 虚拟化平台，以及一套让 OEM 固件与硬件身份保持一致的工具。
 
-![Kiln VM 生态架构图](ecosystem.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/ecosystem-zh-dark.svg">
+  <img alt="kiln-vm 生态：kiln-hardware-profile、kiln、kiln-qemu、kiln-ovmf 与 kiln-vm-check" src="images/ecosystem-zh-light.svg" width="100%">
+</picture>
 
-## 开源仓库总览
+> [!TIP]
+> **推荐搭配：整套组件。** 用 [Kiln](https://github.com/kiln-vm/kiln) 管理虚拟机，用 [kiln-qemu](https://github.com/kiln-vm/kiln-qemu) 作为 QEMU、[kiln-ovmf](https://github.com/kiln-vm/kiln-ovmf) 作为 UEFI 固件，加上 [kiln-hardware-profile](https://github.com/kiln-vm/kiln-hardware-profile) 生成一致的 OEM 硬件身份，最后在 Windows 里用 [kiln-vm-check](https://github.com/kiln-vm/kiln-vm-check) 核对。各组件也能单独搭配原版 QEMU 和 OVMF 使用，但只有整套配合，同一份身份才能贯穿 SMBIOS、ACPI、PCI 和固件。
 
-| 仓库 | 最新版本 | 许可证 | 职责 |
+## 仓库
+
+| 仓库 | 最新版本 | 许可证 | 作用 |
 | :--- | :--- | :--- | :--- |
-| **[kiln](https://github.com/kiln-vm/kiln)** | `v0.9.3` | Apache-2.0 | 核心编排平台（`kilnd` 守护进程 + `kiln` CLI + Web 网关）：直连 QMP、确定性 Plan v2 预览、L3 感知独占绑核、VFIO 直通、USB 自动回插、回滚日志与崩溃接管 |
-| **[kiln-hardware-profile](https://github.com/kiln-vm/kiln-hardware-profile)** | `v1.2.1` | Apache-2.0 | 确定性 Plan v2 硬件身份插件：内置 5 套 OEM 预设、同步电池 `.aml`、SMBIOS/ACPI/PCI/NVMe/真实 OUI MAC 合成与 `-fw_cfg` 动态固件联动 |
-| **[kiln-ovmf](https://github.com/kiln-vm/kiln-ovmf)** | `v1.1.0` | Apache-2.0 | 基于 `edk2-stable202611` 的通用动态 OEM UEFI 固件（`4 MB + SMM + Secure Boot + TPM 2.0`），内置自定义开机 Logo 与离线 NVRAM 清理脚本 |
-| **[kiln-vm-check](https://github.com/kiln-vm/kiln-vm-check)** | `v1.2.0` | Apache-2.0 | 零依赖单文件 Windows x64 硬件信息与 9 项整机跨源一致性体检工具（`vm-check.exe`） |
+| **[kiln](https://github.com/kiln-vm/kiln)** | `v0.9.3` | Apache-2.0 | 编排器：`kilnd` 守护进程 + `kiln` 命令行。直连 QMP、Plan v2 预演、独占绑核、VFIO 直通、USB 自动回插、回滚日志、崩溃接管 |
+| **[kiln-qemu](https://github.com/kiln-vm/kiln-qemu)** | `v1.1.1` | GPL-2.0 | QEMU 11.1.4 加 5 个子系统补丁：SMBIOS 机箱与内存字段、ACPI 表头参数、PCI/NVMe ID 覆盖、HDA 编解码器厂商、USB 直通修复与输入控制 |
+| **[kiln-ovmf](https://github.com/kiln-vm/kiln-ovmf)** | `v1.1.1` | Apache-2.0 | 一份 UEFI 固件，经 `fw_cfg` 切换任意 OEM 身份（`edk2-stable202611`，4 MB + SMM + Secure Boot + TPM 2.0），自定义开机 Logo，离线 NVRAM 清理 |
+| **[kiln-hardware-profile](https://github.com/kiln-vm/kiln-hardware-profile)** | `v1.2.1` | Apache-2.0 | Plan v2 插件：5 套 OEM 预设，确定性生成 SMBIOS/ACPI/PCI/NVMe/MAC 身份、电池 `.aml`，以及给 kiln-ovmf 的固件键 |
+| **[kiln-vm-check](https://github.com/kiln-vm/kiln-vm-check)** | `v1.2.0` | Apache-2.0 | 零依赖 Windows x64 工具（`vm-check.exe`），报告客户机的硬件身份与跨来源一致性 |
 
-## 端到端启动与验收流程
+## 启动与核对流程
 
 ```mermaid
 flowchart LR
     A["vm.toml + host.toml"] --> B["kiln plan / vm start"]
-    B --> C["kiln-hardware-profile<br/>合成 OEM 计划与 -fw_cfg"]
-    C --> D["QEMU / KVM<br/>拉起隔离态 VFIO 客户机"]
-    C -. "opt/org.kiln/*" .-> E["kiln-ovmf<br/>PEI 动态 PCD 与 Secure Boot"]
+    B --> C["kiln-hardware-profile<br/>OEM 身份 + -fw_cfg 键"]
+    C --> D["kiln-qemu + KVM<br/>带 VFIO 设备的客户机"]
+    C -. "opt/org.kiln/*" .-> E["kiln-ovmf<br/>固件应用身份"]
     E --> D
     D --> F["Windows 11 客户机"]
-    F --> G["kiln-vm-check (vm-check.exe)<br/>13 维度一致性验收体检"]
+    F --> G["kiln-vm-check<br/>身份与一致性报告"]
 ```
 
-## 快速拉取成品
+## 下载发行版
 
 ```bash
 gh release download v0.9.3 --repo kiln-vm/kiln
-gh release download v1.1.0 --repo kiln-vm/kiln-ovmf
+gh release download v1.1.1 --repo kiln-vm/kiln-qemu
+gh release download v1.1.1 --repo kiln-vm/kiln-ovmf
 gh release download v1.2.1 --repo kiln-vm/kiln-hardware-profile
 gh release download v1.2.0 --repo kiln-vm/kiln-vm-check
 ```
