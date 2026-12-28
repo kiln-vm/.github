@@ -17,9 +17,9 @@
 | 仓库 | 最新版本 | 许可证 | 作用 |
 | :--- | :--- | :--- | :--- |
 | **[kiln](https://github.com/kiln-vm/kiln)** | `v0.9.3` | Apache-2.0 | 编排器：`kilnd` 守护进程 + `kiln` 命令行。直连 QMP、Plan v2 预演、独占绑核、VFIO 直通、USB 自动回插、回滚日志、崩溃接管 |
-| **[kiln-qemu](https://github.com/kiln-vm/kiln-qemu)** | `v1.1.3` | GPL-2.0 | QEMU 11.1.4 加 5 个子系统补丁：SMBIOS 机箱与内存字段、ACPI 表头参数、PCI/NVMe ID 覆盖、HDA 编解码器厂商、USB 直通修复与输入控制 |
+| **[kiln-qemu](https://github.com/kiln-vm/kiln-qemu)** | `v1.1.4` | GPL-2.0 | QEMU 11.1.4 加 5 个子系统补丁：SMBIOS 机箱与内存字段、ACPI 表头参数、PCI/NVMe ID 覆盖、HDA 编解码器厂商、USB 直通修复与输入控制 |
 | **[kiln-ovmf](https://github.com/kiln-vm/kiln-ovmf)** | `v1.1.1` | Apache-2.0 | 一份 UEFI 固件，经 `fw_cfg` 切换任意 OEM 身份（`edk2-stable202611`，4 MB + SMM + Secure Boot + TPM 2.0），自定义开机 Logo，离线 NVRAM 清理 |
-| **[kiln-hardware-profile](https://github.com/kiln-vm/kiln-hardware-profile)** | `v1.2.2` | Apache-2.0 | Plan v2 插件：5 套 OEM 预设，确定性生成 SMBIOS/ACPI/PCI/NVMe/MAC 身份、电池 `.aml`，以及给 kiln-ovmf 的固件键 |
+| **[kiln-hardware-profile](https://github.com/kiln-vm/kiln-hardware-profile)** | `v1.3.0` | Apache-2.0 | Plan v2 插件：5 套 OEM 预设，确定性生成 SMBIOS/ACPI/PCI/NVMe/MAC 身份、电池 `.aml`，以及给 kiln-ovmf 的固件键 |
 | **[kiln-vm-check](https://github.com/kiln-vm/kiln-vm-check)** | `v1.2.0` | Apache-2.0 | 零依赖 Windows x64 工具（`vm-check.exe`），报告客户机的硬件身份与跨来源一致性 |
 
 ## 启动与核对流程
@@ -39,8 +39,8 @@ flowchart LR
 
 ```bash
 gh release download v0.9.3 --repo kiln-vm/kiln
-gh release download v1.1.3 --repo kiln-vm/kiln-qemu
+gh release download v1.1.4 --repo kiln-vm/kiln-qemu
 gh release download v1.1.1 --repo kiln-vm/kiln-ovmf
-gh release download v1.2.2 --repo kiln-vm/kiln-hardware-profile
+gh release download v1.3.0 --repo kiln-vm/kiln-hardware-profile
 gh release download v1.2.0 --repo kiln-vm/kiln-vm-check
 ```
