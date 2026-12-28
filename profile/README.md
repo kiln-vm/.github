@@ -21,9 +21,9 @@ A modular Linux KVM/VFIO virtualization platform with a coherent OEM firmware an
 | Repository | Latest | License | Role |
 | :--- | :--- | :--- | :--- |
 | **[kiln](https://github.com/kiln-vm/kiln)** | `v0.9.3` | Apache-2.0 | Orchestrator: `kilnd` daemon + `kiln` CLI. Direct QMP, dry-run Plan v2, exclusive CPU pinning, VFIO passthrough, USB auto-replug, undo-journal rollback, crash takeover |
-| **[kiln-qemu](https://github.com/kiln-vm/kiln-qemu)** | `v1.1.1` | GPL-2.0 | QEMU 11.1.4 with 5 subsystem patches: SMBIOS chassis and memory fields, ACPI header options, PCI/NVMe ID overrides, HDA codec vendor, USB passthrough fixes and input control |
+| **[kiln-qemu](https://github.com/kiln-vm/kiln-qemu)** | `v1.1.2` | GPL-2.0 | QEMU 11.1.4 with 5 subsystem patches: SMBIOS chassis and memory fields, ACPI header options, PCI/NVMe ID overrides, HDA codec vendor, USB passthrough fixes and input control |
 | **[kiln-ovmf](https://github.com/kiln-vm/kiln-ovmf)** | `v1.1.1` | Apache-2.0 | One UEFI firmware for any OEM identity, set through `fw_cfg` (`edk2-stable202611`, 4 MB + SMM + Secure Boot + TPM 2.0), custom boot logo, offline NVRAM cleaner |
-| **[kiln-hardware-profile](https://github.com/kiln-vm/kiln-hardware-profile)** | `v1.2.1` | Apache-2.0 | Plan v2 plugin: 5 OEM presets, deterministic SMBIOS/ACPI/PCI/NVMe/MAC identity, battery `.aml`, firmware keys for kiln-ovmf |
+| **[kiln-hardware-profile](https://github.com/kiln-vm/kiln-hardware-profile)** | `v1.2.2` | Apache-2.0 | Plan v2 plugin: 5 OEM presets, deterministic SMBIOS/ACPI/PCI/NVMe/MAC identity, battery `.aml`, firmware keys for kiln-ovmf |
 | **[kiln-vm-check](https://github.com/kiln-vm/kiln-vm-check)** | `v1.2.0` | Apache-2.0 | Zero-dependency Windows x64 tool (`vm-check.exe`) that reports the guest's hardware identity and cross-source consistency |
 
 ## Boot and verification flow
@@ -43,8 +43,8 @@ flowchart LR
 
 ```bash
 gh release download v0.9.3 --repo kiln-vm/kiln
-gh release download v1.1.1 --repo kiln-vm/kiln-qemu
+gh release download v1.1.2 --repo kiln-vm/kiln-qemu
 gh release download v1.1.1 --repo kiln-vm/kiln-ovmf
-gh release download v1.2.1 --repo kiln-vm/kiln-hardware-profile
+gh release download v1.2.2 --repo kiln-vm/kiln-hardware-profile
 gh release download v1.2.0 --repo kiln-vm/kiln-vm-check
 ```
