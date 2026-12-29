@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 338" width="880" height="338" role="img" aria-label="Host settings before a VM starts, while it runs and after it stops">
+<title>Host settings before a VM starts, while it runs and after it stops</title>
+<defs>
+  <style>
+    .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", "DejaVu Sans Mono", "Noto Sans Mono CJK SC", monospace; }
+    .t-text { fill: #f0f6fc; }
+    .t-muted { fill: #9198a1; }
+    .t-subtle { fill: #6e7681; }
+    
+  </style>
+<marker id="arrow-a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" fill="#fb923c"/></marker>
+<marker id="arrow-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" fill="#4ade80"/></marker>
+<marker id="arrow-base" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" fill="#9198a1"/></marker>
+</defs>
+<rect x="190" y="3" width="207" height="264" rx="14" fill="#000000" stroke="none" stroke-width="1" fill-opacity="0.35"/><rect x="190" y="1" width="207" height="264" rx="14" fill="#151b23" stroke="none" stroke-width="1"/><rect x="190.5" y="1.5" width="206" height="263" rx="14" fill="none" stroke="#3d444d" stroke-width="1"/>
+<text x="293.5" y="33" class="sans" fill="#f0f6fc" font-size="16.5" font-weight="700" text-anchor="middle" xml:space="preserve">开机前</text>
+<rect x="431" y="3" width="207" height="264" rx="14" fill="#000000" stroke="none" stroke-width="1" fill-opacity="0.35"/><rect x="431" y="1" width="207" height="264" rx="14" fill="#0d1117" stroke="none" stroke-width="1"/><rect x="431" y="1" width="207" height="264" rx="14" fill="#fb923c" stroke="none" stroke-width="1" fill-opacity="0.12"/><rect x="431.5" y="1.5" width="206" height="263" rx="14" fill="none" stroke="#fb923c" stroke-width="1.2" stroke-opacity="0.85"/>
+<text x="534.5" y="33" class="sans" fill="#fb923c" font-size="16.5" font-weight="700" text-anchor="middle" xml:space="preserve">虚拟机运行中</text>
+<rect x="672" y="3" width="207" height="264" rx="14" fill="#000000" stroke="none" stroke-width="1" fill-opacity="0.35"/><rect x="672" y="1" width="207" height="264" rx="14" fill="#0d1117" stroke="none" stroke-width="1"/><rect x="672" y="1" width="207" height="264" rx="14" fill="#4ade80" stroke="none" stroke-width="1" fill-opacity="0.12"/><rect x="672.5" y="1.5" width="206" height="263" rx="14" fill="none" stroke="#4ade80" stroke-width="1.2" stroke-opacity="0.85"/>
+<text x="775.5" y="33" class="sans" fill="#4ade80" font-size="16.5" font-weight="700" text-anchor="middle" xml:space="preserve">关机后</text>
+<rect x="1" y="57" width="38" height="38" rx="10.26" fill="#9198a1" stroke="none" stroke-width="1" fill-opacity="0.18"/><g transform="translate(8.22,64.22) scale(0.9817)" fill="none" stroke="#9198a1" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.4 4.5v15"/><rect x="4.6" y="6.5" width="17" height="10" rx="2"/><circle cx="9.4" cy="11.5" r="2.6"/><circle cx="16.6" cy="11.5" r="2.6"/><path d="M7.5 16.5v2.6M10.5 16.5v2.6M13.5 16.5v2.6"/></g>
+<text x="50" y="81.5" class="sans t-text" font-size="15.5" font-weight="600" text-anchor="start" xml:space="preserve">显卡</text>
+<path d="M204,50 h179" stroke="#3d444d" stroke-opacity="1" stroke-width="1"/>
+<text x="293.5" y="81" class="sans" fill="#f0f6fc" font-size="14.5" font-weight="400" text-anchor="middle" xml:space="preserve">主机的驱动</text>
+<path d="M445,50 h179" stroke="#fb923c" stroke-opacity="0.35" stroke-width="1"/>
+<text x="534.5" y="81" class="sans" fill="#fb923c" font-size="14.5" font-weight="600" text-anchor="middle" xml:space="preserve">交给虚拟机</text>
+<path d="M686,50 h179" stroke="#4ade80" stroke-opacity="0.35" stroke-width="1"/>
+<text x="775.5" y="81" class="sans" fill="#f0f6fc" font-size="14.5" font-weight="400" text-anchor="middle" xml:space="preserve">主机的驱动</text>
+<path d="M404,76 L426,76" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow-base)"/>
+<path d="M645,76 L667,76" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow-base)"/>
+<rect x="1" y="109" width="38" height="38" rx="10.26" fill="#9198a1" stroke="none" stroke-width="1" fill-opacity="0.18"/><g transform="translate(8.22,116.22) scale(0.9817)" fill="none" stroke="#9198a1" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.8" y="3.8" width="6.8" height="6.8" rx="1.6"/><rect x="13.4" y="3.8" width="6.8" height="6.8" rx="1.6"/><rect x="3.8" y="13.4" width="6.8" height="6.8" rx="1.6"/><rect x="13.4" y="13.4" width="6.8" height="6.8" rx="1.6"/></g>
+<text x="50" y="133.5" class="sans t-text" font-size="15.5" font-weight="600" text-anchor="start" xml:space="preserve">主机的程序</text>
+<path d="M204,102 h179" stroke="#3d444d" stroke-opacity="1" stroke-width="1"/>
+<text x="293.5" y="133" class="sans" fill="#f0f6fc" font-size="14.5" font-weight="400" text-anchor="middle" xml:space="preserve">所有 CPU</text>
+<path d="M445,102 h179" stroke="#fb923c" stroke-opacity="0.35" stroke-width="1"/>
+<text x="534.5" y="133" class="sans" fill="#fb923c" font-size="14.5" font-weight="600" text-anchor="middle" xml:space="preserve">不占虚拟机的核</text>
+<path d="M686,102 h179" stroke="#4ade80" stroke-opacity="0.35" stroke-width="1"/>
+<text x="775.5" y="133" class="sans" fill="#f0f6fc" font-size="14.5" font-weight="400" text-anchor="middle" xml:space="preserve">所有 CPU</text>
+<path d="M404,128 L426,128" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow-base)"/>
+<path d="M645,128 L667,128" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow-base)"/>
+<rect x="1" y="161" width="38" height="38" rx="10.26" fill="#9198a1" stroke="none" stroke-width="1" fill-opacity="0.18"/><g transform="translate(8.22,168.22) scale(0.9817)" fill="none" stroke="#9198a1" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2.6 5.2 13.4h5.7L10 21.4l8.8-11.5h-6z"/></g>
+<text x="50" y="185.5" class="sans t-text" font-size="15.5" font-weight="600" text-anchor="start" xml:space="preserve">硬件中断</text>
+<path d="M204,154 h179" stroke="#3d444d" stroke-opacity="1" stroke-width="1"/>
+<text x="293.5" y="185" class="sans" fill="#f0f6fc" font-size="14.5" font-weight="400" text-anchor="middle" xml:space="preserve">所有 CPU</text>
+<path d="M445,154 h179" stroke="#fb923c" stroke-opacity="0.35" stroke-width="1"/>
+<text x="534.5" y="185" class="sans" fill="#fb923c" font-size="14.5" font-weight="600" text-anchor="middle" xml:space="preserve">不占虚拟机的核</text>
+<path d="M686,154 h179" stroke="#4ade80" stroke-opacity="0.35" stroke-width="1"/>
+<text x="775.5" y="185" class="sans" fill="#f0f6fc" font-size="14.5" font-weight="400" text-anchor="middle" xml:space="preserve">所有 CPU</text>
+<path d="M404,180 L426,180" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow-base)"/>
+<path d="M645,180 L667,180" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow-base)"/>
+<rect x="1" y="213" width="38" height="38" rx="10.26" fill="#9198a1" stroke="none" stroke-width="1" fill-opacity="0.18"/><g transform="translate(8.22,220.22) scale(0.9817)" fill="none" stroke="#9198a1" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.4 17.8a8.7 8.7 0 1 1 15.2 0"/><path d="m12.6 13.2 3.4-4.4"/><circle cx="11.8" cy="14.2" r="1.5"/></g>
+<text x="50" y="237.5" class="sans t-text" font-size="15.5" font-weight="600" text-anchor="start" xml:space="preserve">CPU 调频</text>
+<path d="M204,206 h179" stroke="#3d444d" stroke-opacity="1" stroke-width="1"/>
+<text x="293.5" y="237" class="sans" fill="#f0f6fc" font-size="14.5" font-weight="400" text-anchor="middle" xml:space="preserve">你的设置</text>
+<path d="M445,206 h179" stroke="#fb923c" stroke-opacity="0.35" stroke-width="1"/>
+<text x="534.5" y="237" class="sans" fill="#fb923c" font-size="14.5" font-weight="600" text-anchor="middle" xml:space="preserve">最高性能</text>
+<path d="M686,206 h179" stroke="#4ade80" stroke-opacity="0.35" stroke-width="1"/>
+<text x="775.5" y="237" class="sans" fill="#f0f6fc" font-size="14.5" font-weight="400" text-anchor="middle" xml:space="preserve">你的设置</text>
+<path d="M404,232 L426,232" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow-base)"/>
+<path d="M645,232 L667,232" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow-base)"/>
+<path d="M293.5,272 L293.5,309 L347.5,309" fill="none" stroke="#fb923c" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow-a)"/>
+<path d="M721.5,309 L775.5,309 L775.5,273" fill="none" stroke="#4ade80" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow-g)"/>
+<rect x="354.5" y="288" width="360" height="46" rx="12" fill="#000000" stroke="none" stroke-width="1" fill-opacity="0.35"/><rect x="354.5" y="286" width="360" height="46" rx="12" fill="#151b23" stroke="none" stroke-width="1"/><rect x="355" y="286.5" width="359" height="45" rx="12" fill="none" stroke="#fb923c" stroke-width="1.2" stroke-opacity="0.85"/>
+<g transform="translate(368.5,297) scale(1.0000)" fill="none" stroke="#fb923c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.4 6.4a2 2 0 0 1 2-2h9.2l4 4v9.2a2 2 0 0 1-2 2H6.4a2 2 0 0 1-2-2z"/><path d="M8 4.6v4.6h7V4.6M8 19.4v-5.6h8v5.6"/></g>
+<text x="404.5" y="314.5" class="sans t-text" font-size="15" font-weight="600" text-anchor="start" xml:space="preserve">先把原来的值存到硬盘，再改</text>
+</svg>
