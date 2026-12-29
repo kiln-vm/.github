@@ -20,7 +20,7 @@ A modular Linux KVM/VFIO virtualization platform with a coherent OEM firmware an
 
 | Repository | Latest | License | Role |
 | :--- | :--- | :--- | :--- |
-| **[kiln](https://github.com/kiln-vm/kiln)** | `v0.9.3` | Apache-2.0 | Orchestrator: `kilnd` daemon + `kiln` CLI. Direct QMP, dry-run Plan v2, exclusive CPU pinning, VFIO passthrough, USB auto-replug, undo-journal rollback, crash takeover |
+| **[kiln](https://github.com/kiln-vm/kiln)** | `v0.10.0` | Apache-2.0 | Orchestrator: `kilnd` daemon + `kiln` CLI. Direct QMP, dry-run Plan v2, exclusive CPU pinning, VFIO passthrough, USB auto-replug, undo-journal rollback, crash takeover |
 | **[kiln-qemu](https://github.com/kiln-vm/kiln-qemu)** | `v1.2.2` | GPL-2.0 | QEMU 11.1.4 with patches by category: SMBIOS chassis and memory fields, ACPI header options, PCI/NVMe ID overrides, HDA codec vendor, USB passthrough fixes and input control, AMD virtualization |
 | **[kiln-ovmf](https://github.com/kiln-vm/kiln-ovmf)** | `v1.1.1` | Apache-2.0 | One UEFI firmware for any OEM identity, set through `fw_cfg` (`edk2-stable202611`, 4 MB + SMM + Secure Boot + TPM 2.0), custom boot logo, offline NVRAM cleaner |
 | **[kiln-hardware-profile](https://github.com/kiln-vm/kiln-hardware-profile)** | `v1.4.0` | Apache-2.0 | Plan v2 plugin: 5 OEM presets, deterministic SMBIOS/ACPI/PCI/NVMe/MAC identity, battery `.aml`, firmware keys for kiln-ovmf |
@@ -42,7 +42,7 @@ flowchart LR
 ## Download the releases
 
 ```bash
-gh release download v0.9.3 --repo kiln-vm/kiln
+gh release download v0.10.0 --repo kiln-vm/kiln
 gh release download v1.2.2 --repo kiln-vm/kiln-qemu
 gh release download v1.1.1 --repo kiln-vm/kiln-ovmf
 gh release download v1.4.0 --repo kiln-vm/kiln-hardware-profile
