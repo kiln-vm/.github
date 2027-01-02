@@ -107,7 +107,7 @@ Kiln 每次改动之前，先记下原来的值。虚拟机关掉，或者启动
 
 | 仓库 | 最新版本 | 许可证 | 是什么 |
 | :--- | :--- | :--- | :--- |
-| **[kiln](https://github.com/kiln-vm/kiln)** | `v0.11.0` | Apache-2.0 | `kilnd` 服务和 `kiln` 命令：看计划、启动、分配 CPU 核和设备、还原主机 |
+| **[kiln](https://github.com/kiln-vm/kiln)** | `v0.11.1` | Apache-2.0 | `kilnd` 服务和 `kiln` 命令：看计划、启动、分配 CPU 核和设备、还原主机 |
 | **[kiln-qemu](https://github.com/kiln-vm/kiln-qemu)** | `v1.2.2` | GPL-2.0 | QEMU 11.1.4 加四个补丁，一类一个 |
 | **[kiln-ovmf](https://github.com/kiln-vm/kiln-ovmf)** | `v1.1.1` | Apache-2.0 | UEFI 固件（`edk2-stable202611`），带安全启动、TPM 2.0 和自己的开机 Logo，身份按虚拟机设置 |
 | **[kiln-hardware-profile](https://github.com/kiln-vm/kiln-hardware-profile)** | `v1.5.0` | Apache-2.0 | Kiln 插件，自带五套 OEM 身份配置 |
@@ -118,7 +118,7 @@ Kiln 每次改动之前，先记下原来的值。虚拟机关掉，或者启动
 需要一台装了 Linux 的 x86_64 电脑，支持 KVM，使用 systemd；要把 PCI 设备交给虚拟机，还需要 IOMMU。下载发行版，再按[安装说明](https://github.com/kiln-vm/kiln/blob/main/README.zh-CN.md#安装)操作：
 
 ```bash
-gh release download v0.11.0 --repo kiln-vm/kiln
+gh release download v0.11.1 --repo kiln-vm/kiln
 gh release download v1.2.2 --repo kiln-vm/kiln-qemu
 gh release download v1.1.1 --repo kiln-vm/kiln-ovmf
 gh release download v1.5.0 --repo kiln-vm/kiln-hardware-profile
