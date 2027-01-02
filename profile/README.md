@@ -92,6 +92,7 @@ reverse order. If Kiln itself restarts, running VMs keep running.
 
 [kiln-hardware-profile](https://github.com/kiln-vm/kiln-hardware-profile) writes one coherent OEM identity into the plan, so that SMBIOS, ACPI,
 PCI, disks, network card and firmware agree with each other. A VM gets the same values at every start.
+One command, `kiln vm identity`, turns it into a computer of another brand, or back into an earlier one.
 [kiln-ovmf](https://github.com/kiln-vm/kiln-ovmf) reads its part while booting, so one firmware file serves all VMs.
 
 ### QEMU with four patches
@@ -121,10 +122,10 @@ hardware information in 12 areas, compares it with nine rules, and saves the rep
 
 | Repository | Latest | License | What it is |
 | :--- | :--- | :--- | :--- |
-| **[kiln](https://github.com/kiln-vm/kiln)** | `v0.10.0` | Apache-2.0 | The `kilnd` service and the `kiln` command: plan, start, CPU cores, devices, undo |
+| **[kiln](https://github.com/kiln-vm/kiln)** | `v0.11.0` | Apache-2.0 | The `kilnd` service and the `kiln` command: plan, start, CPU cores, devices, undo |
 | **[kiln-qemu](https://github.com/kiln-vm/kiln-qemu)** | `v1.2.2` | GPL-2.0 | QEMU 11.1.4 with four patches, one per category |
 | **[kiln-ovmf](https://github.com/kiln-vm/kiln-ovmf)** | `v1.1.1` | Apache-2.0 | UEFI firmware (`edk2-stable202611`) with Secure Boot, TPM 2.0 and its own boot logo; the identity is set per VM |
-| **[kiln-hardware-profile](https://github.com/kiln-vm/kiln-hardware-profile)** | `v1.4.0` | Apache-2.0 | Kiln plugin with five OEM profiles |
+| **[kiln-hardware-profile](https://github.com/kiln-vm/kiln-hardware-profile)** | `v1.5.0` | Apache-2.0 | Kiln plugin with five OEM profiles |
 | **[kiln-vm-check](https://github.com/kiln-vm/kiln-vm-check)** | `v1.2.0` | Apache-2.0 | Windows program that reports the hardware identity and whether it is consistent |
 
 ## Get started
@@ -133,10 +134,10 @@ You need an x86_64 PC with Linux, KVM and systemd, plus an IOMMU if you want to 
 releases and follow the [installation steps](https://github.com/kiln-vm/kiln#installation):
 
 ```bash
-gh release download v0.10.0 --repo kiln-vm/kiln
+gh release download v0.11.0 --repo kiln-vm/kiln
 gh release download v1.2.2 --repo kiln-vm/kiln-qemu
 gh release download v1.1.1 --repo kiln-vm/kiln-ovmf
-gh release download v1.4.0 --repo kiln-vm/kiln-hardware-profile
+gh release download v1.5.0 --repo kiln-vm/kiln-hardware-profile
 gh release download v1.2.0 --repo kiln-vm/kiln-vm-check
 ```
 
